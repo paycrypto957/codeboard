@@ -31,3 +31,6 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Local secrets (override files holding real API keys) ###
+src/main/resources/application-local.yml
